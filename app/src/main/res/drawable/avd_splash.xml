@@ -1,0 +1,43 @@
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:name="vector"
+            android:width="960dp"
+            android:height="960dp"
+            android:viewportWidth="960"
+            android:viewportHeight="960">
+            <group
+                android:name="group"
+                android:pivotX="480"
+                android:pivotY="480">
+                <path
+                    android:name="path"
+                    android:pathData="M 480 640 Q 497 640 509.5 627.5 Q 522 615 522 598 Q 522 581 509.5 568.5 Q 497 556 480 556 Q 463 556 450.5 568.5 Q 438 581 438 598 Q 438 615 450.5 627.5 Q 463 640 480 640 Z M 450 516 L 510 516 Q 510 497 511.5 486 Q 513 475 516 468 Q 520 460 527.5 451.5 Q 535 443 552 426 Q 573 405 583.5 384 Q 594 363 594 342 Q 594 295 563 267.5 Q 532 240 480 240 Q 439 240 408 263 Q 377 286 366 324 L 420 346 Q 427 323 443 310.5 Q 459 298 480 298 Q 504 298 519 311 Q 534 324 534 344 Q 534 361 526.5 373.5 Q 519 386 500 402 Q 483 416 473 427.5 Q 463 439 458 450 Q 453 460 451.5 474.5 Q 450 489 450 516 Z M 480 774 Q 602 662 661 570.5 Q 720 479 720 408 Q 720 299 650.5 229.5 Q 581 160 480 160 Q 379 160 309.5 229.5 Q 240 299 240 408 Q 240 479 299 570.5 Q 358 662 480 774 Z M 480 880 Q 319 743 239.5 625.5 Q 160 508 160 408 Q 160 258 256.5 169 Q 353 80 480 80 Q 607 80 703.5 169 Q 800 258 800 408 Q 800 508 720.5 625.5 Q 641 743 480 880 Z M 480 400 Z"
+                    android:fillColor="#d3d3d3"
+                    android:strokeWidth="1"/>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="group">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:propertyName="scaleX"
+                    android:duration="1000"
+                    android:valueFrom="0"
+                    android:valueTo="0.7"
+                    android:valueType="floatType"
+                    android:interpolator="@android:anim/bounce_interpolator"/>
+                <objectAnimator
+                    android:propertyName="scaleY"
+                    android:duration="1000"
+                    android:valueFrom="0"
+                    android:valueTo="0.7"
+                    android:valueType="floatType"
+                    android:interpolator="@android:anim/bounce_interpolator"/>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>
